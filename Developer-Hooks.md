@@ -9,4 +9,5 @@ add_filter( 'billz_wp_sync_disable_updating_product_short_description', '__retur
 add_filter( 'billz_wp_sync_disable_updating_product_attributes', '__return_true' );
 add_filter( 'billz_wp_sync_disable_updating_product_categories', '__return_true' );
 add_filter( 'billz_wp_sync_disable_updating_product_taxonomies', '__return_true' );
+add_filter( 'billz_wp_sync_merge_product_categories', '__return_true' );
 ```
